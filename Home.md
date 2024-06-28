@@ -12,3 +12,5 @@
 
 ### Hardware used: 
 ### 1 - h100, 4 - L40s
+
+### download link - https://huggingface.co/MUSTAR/Rigel-rvc-base-pretrained-model
